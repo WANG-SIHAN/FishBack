@@ -1,0 +1,2283 @@
+{
+  "version": "qwen_fidelity_protocol_v1",
+  "model_repo": "Qwen/Qwen3-8B",
+  "concept": "verb_third",
+  "layer_idx": 18,
+  "ids": [
+    2,
+    4,
+    6,
+    7,
+    8,
+    12,
+    14,
+    15,
+    16,
+    20,
+    23,
+    24,
+    29,
+    34,
+    57,
+    58,
+    68,
+    75,
+    81,
+    98
+  ],
+  "identities": [
+    {
+      "context_id": 2,
+      "position": 93,
+      "seq_len": 175
+    },
+    {
+      "context_id": 4,
+      "position": 214,
+      "seq_len": 256
+    },
+    {
+      "context_id": 6,
+      "position": 21,
+      "seq_len": 256
+    },
+    {
+      "context_id": 7,
+      "position": 148,
+      "seq_len": 256
+    },
+    {
+      "context_id": 8,
+      "position": 42,
+      "seq_len": 206
+    },
+    {
+      "context_id": 12,
+      "position": 76,
+      "seq_len": 256
+    },
+    {
+      "context_id": 14,
+      "position": 92,
+      "seq_len": 256
+    },
+    {
+      "context_id": 15,
+      "position": 186,
+      "seq_len": 256
+    },
+    {
+      "context_id": 16,
+      "position": 61,
+      "seq_len": 256
+    },
+    {
+      "context_id": 20,
+      "position": 23,
+      "seq_len": 201
+    },
+    {
+      "context_id": 23,
+      "position": 71,
+      "seq_len": 256
+    },
+    {
+      "context_id": 24,
+      "position": 229,
+      "seq_len": 256
+    },
+    {
+      "context_id": 29,
+      "position": 42,
+      "seq_len": 103
+    },
+    {
+      "context_id": 34,
+      "position": 96,
+      "seq_len": 256
+    },
+    {
+      "context_id": 57,
+      "position": 83,
+      "seq_len": 256
+    },
+    {
+      "context_id": 58,
+      "position": 236,
+      "seq_len": 256
+    },
+    {
+      "context_id": 68,
+      "position": 134,
+      "seq_len": 256
+    },
+    {
+      "context_id": 75,
+      "position": 11,
+      "seq_len": 256
+    },
+    {
+      "context_id": 81,
+      "position": 97,
+      "seq_len": 256
+    },
+    {
+      "context_id": 98,
+      "position": 124,
+      "seq_len": 190
+    }
+  ],
+  "token_pairs": [
+    [
+      4060,
+      15634
+    ],
+    [
+      455,
+      18691
+    ],
+    [
+      7269,
+      34950
+    ],
+    [
+      27460,
+      21051
+    ],
+    [
+      1933,
+      8166
+    ],
+    [
+      18383,
+      48093
+    ],
+    [
+      30238,
+      64780
+    ],
+    [
+      6468,
+      21191
+    ],
+    [
+      13479,
+      68027
+    ],
+    [
+      10280,
+      16790
+    ],
+    [
+      15282,
+      44699
+    ],
+    [
+      15669,
+      48493
+    ],
+    [
+      22769,
+      77979
+    ],
+    [
+      1539,
+      4543
+    ],
+    [
+      4669,
+      31738
+    ],
+    [
+      10306,
+      31995
+    ],
+    [
+      13186,
+      40324
+    ],
+    [
+      8253,
+      26569
+    ],
+    [
+      1778,
+      18525
+    ],
+    [
+      11926,
+      38890
+    ],
+    [
+      47474,
+      62534
+    ],
+    [
+      7201,
+      94273
+    ],
+    [
+      2482,
+      19270
+    ],
+    [
+      878,
+      30358
+    ],
+    [
+      20961,
+      47995
+    ],
+    [
+      1050,
+      5072
+    ],
+    [
+      9534,
+      9539
+    ],
+    [
+      13609,
+      47442
+    ],
+    [
+      12640,
+      24544
+    ],
+    [
+      1078,
+      32685
+    ],
+    [
+      3535,
+      30769
+    ],
+    [
+      12675,
+      46210
+    ],
+    [
+      13652,
+      42086
+    ],
+    [
+      11075,
+      82591
+    ],
+    [
+      6276,
+      29222
+    ],
+    [
+      32066,
+      49677
+    ],
+    [
+      32034,
+      8788
+    ],
+    [
+      31509,
+      37168
+    ],
+    [
+      13175,
+      77304
+    ],
+    [
+      5955,
+      94035
+    ],
+    [
+      61243,
+      66478
+    ],
+    [
+      19783,
+      49531
+    ],
+    [
+      6927,
+      79685
+    ],
+    [
+      746,
+      4917
+    ],
+    [
+      6108,
+      53310
+    ],
+    [
+      24645,
+      54930
+    ],
+    [
+      6459,
+      33061
+    ],
+    [
+      8760,
+      7567
+    ],
+    [
+      18472,
+      42054
+    ],
+    [
+      7668,
+      50142
+    ],
+    [
+      4263,
+      34334
+    ],
+    [
+      4259,
+      39658
+    ],
+    [
+      48854,
+      51304
+    ],
+    [
+      5743,
+      26537
+    ],
+    [
+      19314,
+      83263
+    ],
+    [
+      2468,
+      65876
+    ],
+    [
+      2982,
+      27057
+    ],
+    [
+      2028,
+      49383
+    ],
+    [
+      4411,
+      13605
+    ],
+    [
+      3182,
+      58519
+    ],
+    [
+      7712,
+      43848
+    ],
+    [
+      2768,
+      7706
+    ],
+    [
+      31072,
+      74662
+    ],
+    [
+      15840,
+      38571
+    ],
+    [
+      35531,
+      35008
+    ],
+    [
+      23362,
+      77709
+    ],
+    [
+      18379,
+      56824
+    ],
+    [
+      14907,
+      36067
+    ],
+    [
+      16557,
+      56222
+    ],
+    [
+      20257,
+      63322
+    ],
+    [
+      810,
+      4776
+    ],
+    [
+      13709,
+      38973
+    ],
+    [
+      19681,
+      95831
+    ],
+    [
+      2685,
+      96715
+    ],
+    [
+      13096,
+      13598
+    ],
+    [
+      7265,
+      12033
+    ],
+    [
+      19016,
+      4648
+    ],
+    [
+      49977,
+      94355
+    ],
+    [
+      28488,
+      26674
+    ],
+    [
+      6628,
+      25935
+    ],
+    [
+      7596,
+      56227
+    ],
+    [
+      84739,
+      68489
+    ],
+    [
+      1371,
+      285
+    ],
+    [
+      50966,
+      28844
+    ],
+    [
+      10279,
+      27627
+    ],
+    [
+      7976,
+      61990
+    ],
+    [
+      4228,
+      31739
+    ],
+    [
+      14906,
+      72953
+    ],
+    [
+      3346,
+      5780
+    ],
+    [
+      12998,
+      65109
+    ],
+    [
+      5834,
+      22111
+    ],
+    [
+      3678,
+      27749
+    ],
+    [
+      26732,
+      82387
+    ],
+    [
+      15759,
+      90187
+    ],
+    [
+      16792,
+      42972
+    ],
+    [
+      95761,
+      13230
+    ],
+    [
+      10397,
+      27688
+    ],
+    [
+      21510,
+      10901
+    ],
+    [
+      13083,
+      51594
+    ],
+    [
+      56576,
+      11074
+    ]
+  ],
+  "groups": [
+    {
+      "group_id": 0,
+      "base_token_ids": [
+        4060
+      ],
+      "target_token_ids": [
+        15634
+      ],
+      "pairs": [
+        {
+          "word0": "see",
+          "word1": "Ġsees",
+          "token_id_0": 4060,
+          "token_id_1": 15634
+        }
+      ]
+    },
+    {
+      "group_id": 1,
+      "base_token_ids": [
+        455
+      ],
+      "target_token_ids": [
+        18691
+      ],
+      "pairs": [
+        {
+          "word0": "get",
+          "word1": "gets",
+          "token_id_0": 455,
+          "token_id_1": 18691
+        }
+      ]
+    },
+    {
+      "group_id": 2,
+      "base_token_ids": [
+        7269
+      ],
+      "target_token_ids": [
+        34950
+      ],
+      "pairs": [
+        {
+          "word0": "Ġimprove",
+          "word1": "Ġimproves",
+          "token_id_0": 7269,
+          "token_id_1": 34950
+        }
+      ]
+    },
+    {
+      "group_id": 3,
+      "base_token_ids": [
+        27460
+      ],
+      "target_token_ids": [
+        21051
+      ],
+      "pairs": [
+        {
+          "word0": "visit",
+          "word1": "Ġvisits",
+          "token_id_0": 27460,
+          "token_id_1": 21051
+        }
+      ]
+    },
+    {
+      "group_id": 4,
+      "base_token_ids": [
+        1933
+      ],
+      "target_token_ids": [
+        8166
+      ],
+      "pairs": [
+        {
+          "word0": "land",
+          "word1": "lands",
+          "token_id_0": 1933,
+          "token_id_1": 8166
+        }
+      ]
+    },
+    {
+      "group_id": 5,
+      "base_token_ids": [
+        18383
+      ],
+      "target_token_ids": [
+        48093
+      ],
+      "pairs": [
+        {
+          "word0": "Ġcelebrate",
+          "word1": "Ġcelebrates",
+          "token_id_0": 18383,
+          "token_id_1": 48093
+        }
+      ]
+    },
+    {
+      "group_id": 6,
+      "base_token_ids": [
+        30238
+      ],
+      "target_token_ids": [
+        64780
+      ],
+      "pairs": [
+        {
+          "word0": "shine",
+          "word1": "Ġshines",
+          "token_id_0": 30238,
+          "token_id_1": 64780
+        }
+      ]
+    },
+    {
+      "group_id": 7,
+      "base_token_ids": [
+        6468
+      ],
+      "target_token_ids": [
+        21191
+      ],
+      "pairs": [
+        {
+          "word0": "Ġspeak",
+          "word1": "Ġspeaks",
+          "token_id_0": 6468,
+          "token_id_1": 21191
+        }
+      ]
+    },
+    {
+      "group_id": 8,
+      "base_token_ids": [
+        13479
+      ],
+      "target_token_ids": [
+        68027
+      ],
+      "pairs": [
+        {
+          "word0": "stock",
+          "word1": "stocks",
+          "token_id_0": 13479,
+          "token_id_1": 68027
+        }
+      ]
+    },
+    {
+      "group_id": 9,
+      "base_token_ids": [
+        10280
+      ],
+      "target_token_ids": [
+        16790
+      ],
+      "pairs": [
+        {
+          "word0": "apply",
+          "word1": "Ġapplies",
+          "token_id_0": 10280,
+          "token_id_1": 16790
+        }
+      ]
+    },
+    {
+      "group_id": 10,
+      "base_token_ids": [
+        15282
+      ],
+      "target_token_ids": [
+        44699
+      ],
+      "pairs": [
+        {
+          "word0": "Ġrecognize",
+          "word1": "Ġrecognizes",
+          "token_id_0": 15282,
+          "token_id_1": 44699
+        }
+      ]
+    },
+    {
+      "group_id": 11,
+      "base_token_ids": [
+        15669
+      ],
+      "target_token_ids": [
+        48493
+      ],
+      "pairs": [
+        {
+          "word0": "Ġhonor",
+          "word1": "Ġhonors",
+          "token_id_0": 15669,
+          "token_id_1": 48493
+        }
+      ]
+    },
+    {
+      "group_id": 12,
+      "base_token_ids": [
+        22769
+      ],
+      "target_token_ids": [
+        77979
+      ],
+      "pairs": [
+        {
+          "word0": "take",
+          "word1": "takes",
+          "token_id_0": 22769,
+          "token_id_1": 77979
+        }
+      ]
+    },
+    {
+      "group_id": 13,
+      "base_token_ids": [
+        1539
+      ],
+      "target_token_ids": [
+        4543
+      ],
+      "pairs": [
+        {
+          "word0": "try",
+          "word1": "tries",
+          "token_id_0": 1539,
+          "token_id_1": 4543
+        }
+      ]
+    },
+    {
+      "group_id": 14,
+      "base_token_ids": [
+        4669
+      ],
+      "target_token_ids": [
+        31738
+      ],
+      "pairs": [
+        {
+          "word0": "Ġenjoy",
+          "word1": "Ġenjoys",
+          "token_id_0": 4669,
+          "token_id_1": 31738
+        }
+      ]
+    },
+    {
+      "group_id": 15,
+      "base_token_ids": [
+        10306
+      ],
+      "target_token_ids": [
+        31995
+      ],
+      "pairs": [
+        {
+          "word0": "Ġmaintain",
+          "word1": "Ġmaintains",
+          "token_id_0": 10306,
+          "token_id_1": 31995
+        }
+      ]
+    },
+    {
+      "group_id": 16,
+      "base_token_ids": [
+        13186
+      ],
+      "target_token_ids": [
+        40324
+      ],
+      "pairs": [
+        {
+          "word0": "Ġexplore",
+          "word1": "Ġexplores",
+          "token_id_0": 13186,
+          "token_id_1": 40324
+        }
+      ]
+    },
+    {
+      "group_id": 17,
+      "base_token_ids": [
+        8253
+      ],
+      "target_token_ids": [
+        26569
+      ],
+      "pairs": [
+        {
+          "word0": "Ġdetermine",
+          "word1": "Ġdetermines",
+          "token_id_0": 8253,
+          "token_id_1": 26569
+        }
+      ]
+    },
+    {
+      "group_id": 18,
+      "base_token_ids": [
+        1778
+      ],
+      "target_token_ids": [
+        18525
+      ],
+      "pairs": [
+        {
+          "word0": "work",
+          "word1": "works",
+          "token_id_0": 1778,
+          "token_id_1": 18525
+        }
+      ]
+    },
+    {
+      "group_id": 19,
+      "base_token_ids": [
+        11926
+      ],
+      "target_token_ids": [
+        38890
+      ],
+      "pairs": [
+        {
+          "word0": "Ġpromote",
+          "word1": "Ġpromotes",
+          "token_id_0": 11926,
+          "token_id_1": 38890
+        }
+      ]
+    },
+    {
+      "group_id": 20,
+      "base_token_ids": [
+        47474
+      ],
+      "target_token_ids": [
+        62534
+      ],
+      "pairs": [
+        {
+          "word0": "plug",
+          "word1": "Ġplugs",
+          "token_id_0": 47474,
+          "token_id_1": 62534
+        }
+      ]
+    },
+    {
+      "group_id": 21,
+      "base_token_ids": [
+        7201
+      ],
+      "target_token_ids": [
+        94273
+      ],
+      "pairs": [
+        {
+          "word0": "look",
+          "word1": "looks",
+          "token_id_0": 7201,
+          "token_id_1": 94273
+        }
+      ]
+    },
+    {
+      "group_id": 22,
+      "base_token_ids": [
+        2482
+      ],
+      "target_token_ids": [
+        19270
+      ],
+      "pairs": [
+        {
+          "word0": "board",
+          "word1": "boards",
+          "token_id_0": 2482,
+          "token_id_1": 19270
+        }
+      ]
+    },
+    {
+      "group_id": 23,
+      "base_token_ids": [
+        878
+      ],
+      "target_token_ids": [
+        30358
+      ],
+      "pairs": [
+        {
+          "word0": "read",
+          "word1": "reads",
+          "token_id_0": 878,
+          "token_id_1": 30358
+        }
+      ]
+    },
+    {
+      "group_id": 24,
+      "base_token_ids": [
+        20961
+      ],
+      "target_token_ids": [
+        47995
+      ],
+      "pairs": [
+        {
+          "word0": "Ġexamine",
+          "word1": "Ġexamines",
+          "token_id_0": 20961,
+          "token_id_1": 47995
+        }
+      ]
+    },
+    {
+      "group_id": 25,
+      "base_token_ids": [
+        1050
+      ],
+      "target_token_ids": [
+        5072
+      ],
+      "pairs": [
+        {
+          "word0": "view",
+          "word1": "views",
+          "token_id_0": 1050,
+          "token_id_1": 5072
+        }
+      ]
+    },
+    {
+      "group_id": 26,
+      "base_token_ids": [
+        9534
+      ],
+      "target_token_ids": [
+        9539
+      ],
+      "pairs": [
+        {
+          "word0": "continue",
+          "word1": "Ġcontinues",
+          "token_id_0": 9534,
+          "token_id_1": 9539
+        }
+      ]
+    },
+    {
+      "group_id": 27,
+      "base_token_ids": [
+        13609
+      ],
+      "target_token_ids": [
+        47442
+      ],
+      "pairs": [
+        {
+          "word0": "prepare",
+          "word1": "Ġprepares",
+          "token_id_0": 13609,
+          "token_id_1": 47442
+        }
+      ]
+    },
+    {
+      "group_id": 28,
+      "base_token_ids": [
+        12640
+      ],
+      "target_token_ids": [
+        24544
+      ],
+      "pairs": [
+        {
+          "word0": "ring",
+          "word1": "Ġrings",
+          "token_id_0": 12640,
+          "token_id_1": 24544
+        }
+      ]
+    },
+    {
+      "group_id": 29,
+      "base_token_ids": [
+        1078
+      ],
+      "target_token_ids": [
+        32685
+      ],
+      "pairs": [
+        {
+          "word0": "load",
+          "word1": "loads",
+          "token_id_0": 1078,
+          "token_id_1": 32685
+        }
+      ]
+    },
+    {
+      "group_id": 30,
+      "base_token_ids": [
+        3535
+      ],
+      "target_token_ids": [
+        30769
+      ],
+      "pairs": [
+        {
+          "word0": "Ġunderstand",
+          "word1": "Ġunderstands",
+          "token_id_0": 3535,
+          "token_id_1": 30769
+        }
+      ]
+    },
+    {
+      "group_id": 31,
+      "base_token_ids": [
+        12675
+      ],
+      "target_token_ids": [
+        46210
+      ],
+      "pairs": [
+        {
+          "word0": "learn",
+          "word1": "Ġlearns",
+          "token_id_0": 12675,
+          "token_id_1": 46210
+        }
+      ]
+    },
+    {
+      "group_id": 32,
+      "base_token_ids": [
+        13652
+      ],
+      "target_token_ids": [
+        42086
+      ],
+      "pairs": [
+        {
+          "word0": "exit",
+          "word1": "Ġexits",
+          "token_id_0": 13652,
+          "token_id_1": 42086
+        }
+      ]
+    },
+    {
+      "group_id": 33,
+      "base_token_ids": [
+        11075
+      ],
+      "target_token_ids": [
+        82591
+      ],
+      "pairs": [
+        {
+          "word0": "Ġachieve",
+          "word1": "Ġachieves",
+          "token_id_0": 11075,
+          "token_id_1": 82591
+        }
+      ]
+    },
+    {
+      "group_id": 34,
+      "base_token_ids": [
+        6276
+      ],
+      "target_token_ids": [
+        29222
+      ],
+      "pairs": [
+        {
+          "word0": "fit",
+          "word1": "fits",
+          "token_id_0": 6276,
+          "token_id_1": 29222
+        }
+      ]
+    },
+    {
+      "group_id": 35,
+      "base_token_ids": [
+        32066
+      ],
+      "target_token_ids": [
+        49677
+      ],
+      "pairs": [
+        {
+          "word0": "eat",
+          "word1": "Ġeats",
+          "token_id_0": 32066,
+          "token_id_1": 49677
+        }
+      ]
+    },
+    {
+      "group_id": 36,
+      "base_token_ids": [
+        32034
+      ],
+      "target_token_ids": [
+        8788
+      ],
+      "pairs": [
+        {
+          "word0": "know",
+          "word1": "Ġknows",
+          "token_id_0": 32034,
+          "token_id_1": 8788
+        }
+      ]
+    },
+    {
+      "group_id": 37,
+      "base_token_ids": [
+        31509
+      ],
+      "target_token_ids": [
+        37168
+      ],
+      "pairs": [
+        {
+          "word0": "rise",
+          "word1": "Ġrises",
+          "token_id_0": 31509,
+          "token_id_1": 37168
+        }
+      ]
+    },
+    {
+      "group_id": 38,
+      "base_token_ids": [
+        13175
+      ],
+      "target_token_ids": [
+        77304
+      ],
+      "pairs": [
+        {
+          "word0": "power",
+          "word1": "powers",
+          "token_id_0": 13175,
+          "token_id_1": 77304
+        }
+      ]
+    },
+    {
+      "group_id": 39,
+      "base_token_ids": [
+        5955
+      ],
+      "target_token_ids": [
+        94035
+      ],
+      "pairs": [
+        {
+          "word0": "submit",
+          "word1": "Ġsubmits",
+          "token_id_0": 5955,
+          "token_id_1": 94035
+        }
+      ]
+    },
+    {
+      "group_id": 40,
+      "base_token_ids": [
+        61243
+      ],
+      "target_token_ids": [
+        66478
+      ],
+      "pairs": [
+        {
+          "word0": "detect",
+          "word1": "Ġdetects",
+          "token_id_0": 61243,
+          "token_id_1": 66478
+        }
+      ]
+    },
+    {
+      "group_id": 41,
+      "base_token_ids": [
+        19783
+      ],
+      "target_token_ids": [
+        49531
+      ],
+      "pairs": [
+        {
+          "word0": "buy",
+          "word1": "Ġbuys",
+          "token_id_0": 19783,
+          "token_id_1": 49531
+        }
+      ]
+    },
+    {
+      "group_id": 42,
+      "base_token_ids": [
+        6927
+      ],
+      "target_token_ids": [
+        79685
+      ],
+      "pairs": [
+        {
+          "word0": "make",
+          "word1": "makes",
+          "token_id_0": 6927,
+          "token_id_1": 79685
+        }
+      ]
+    },
+    {
+      "group_id": 43,
+      "base_token_ids": [
+        746
+      ],
+      "target_token_ids": [
+        4917
+      ],
+      "pairs": [
+        {
+          "word0": "set",
+          "word1": "sets",
+          "token_id_0": 746,
+          "token_id_1": 4917
+        }
+      ]
+    },
+    {
+      "group_id": 44,
+      "base_token_ids": [
+        6108
+      ],
+      "target_token_ids": [
+        53310
+      ],
+      "pairs": [
+        {
+          "word0": "run",
+          "word1": "runs",
+          "token_id_0": 6108,
+          "token_id_1": 53310
+        }
+      ]
+    },
+    {
+      "group_id": 45,
+      "base_token_ids": [
+        24645
+      ],
+      "target_token_ids": [
+        54930
+      ],
+      "pairs": [
+        {
+          "word0": "Ġacknowledge",
+          "word1": "Ġacknowledges",
+          "token_id_0": 24645,
+          "token_id_1": 54930
+        }
+      ]
+    },
+    {
+      "group_id": 46,
+      "base_token_ids": [
+        6459
+      ],
+      "target_token_ids": [
+        33061
+      ],
+      "pairs": [
+        {
+          "word0": "connect",
+          "word1": "Ġconnects",
+          "token_id_0": 6459,
+          "token_id_1": 33061
+        }
+      ]
+    },
+    {
+      "group_id": 47,
+      "base_token_ids": [
+        8760
+      ],
+      "target_token_ids": [
+        7567
+      ],
+      "pairs": [
+        {
+          "word0": "Ġbenefit",
+          "word1": "Ġbenefits",
+          "token_id_0": 8760,
+          "token_id_1": 7567
+        }
+      ]
+    },
+    {
+      "group_id": 48,
+      "base_token_ids": [
+        18472
+      ],
+      "target_token_ids": [
+        42054
+      ],
+      "pairs": [
+        {
+          "word0": "Ġdecrease",
+          "word1": "Ġdecreases",
+          "token_id_0": 18472,
+          "token_id_1": 42054
+        }
+      ]
+    },
+    {
+      "group_id": 49,
+      "base_token_ids": [
+        7668
+      ],
+      "target_token_ids": [
+        50142
+      ],
+      "pairs": [
+        {
+          "word0": "employ",
+          "word1": "Ġemploys",
+          "token_id_0": 7668,
+          "token_id_1": 50142
+        }
+      ]
+    },
+    {
+      "group_id": 50,
+      "base_token_ids": [
+        4263
+      ],
+      "target_token_ids": [
+        34334
+      ],
+      "pairs": [
+        {
+          "word0": "Ġdiscuss",
+          "word1": "Ġdiscusses",
+          "token_id_0": 4263,
+          "token_id_1": 34334
+        }
+      ]
+    },
+    {
+      "group_id": 51,
+      "base_token_ids": [
+        4259
+      ],
+      "target_token_ids": [
+        39658
+      ],
+      "pairs": [
+        {
+          "word0": "last",
+          "word1": "Ġlasts",
+          "token_id_0": 4259,
+          "token_id_1": 39658
+        }
+      ]
+    },
+    {
+      "group_id": 52,
+      "base_token_ids": [
+        48854
+      ],
+      "target_token_ids": [
+        51304
+      ],
+      "pairs": [
+        {
+          "word0": "snap",
+          "word1": "Ġsnaps",
+          "token_id_0": 48854,
+          "token_id_1": 51304
+        }
+      ]
+    },
+    {
+      "group_id": 53,
+      "base_token_ids": [
+        5743
+      ],
+      "target_token_ids": [
+        26537
+      ],
+      "pairs": [
+        {
+          "word0": "fix",
+          "word1": "Ġfixes",
+          "token_id_0": 5743,
+          "token_id_1": 26537
+        }
+      ]
+    },
+    {
+      "group_id": 54,
+      "base_token_ids": [
+        19314
+      ],
+      "target_token_ids": [
+        83263
+      ],
+      "pairs": [
+        {
+          "word0": "Ġinvestigate",
+          "word1": "Ġinvestigates",
+          "token_id_0": 19314,
+          "token_id_1": 83263
+        }
+      ]
+    },
+    {
+      "group_id": 55,
+      "base_token_ids": [
+        2468
+      ],
+      "target_token_ids": [
+        65876
+      ],
+      "pairs": [
+        {
+          "word0": "start",
+          "word1": "starts",
+          "token_id_0": 2468,
+          "token_id_1": 65876
+        }
+      ]
+    },
+    {
+      "group_id": 56,
+      "base_token_ids": [
+        2982
+      ],
+      "target_token_ids": [
+        27057
+      ],
+      "pairs": [
+        {
+          "word0": "do",
+          "word1": "does",
+          "token_id_0": 2982,
+          "token_id_1": 27057
+        }
+      ]
+    },
+    {
+      "group_id": 57,
+      "base_token_ids": [
+        2028
+      ],
+      "target_token_ids": [
+        49383
+      ],
+      "pairs": [
+        {
+          "word0": "check",
+          "word1": "checks",
+          "token_id_0": 2028,
+          "token_id_1": 49383
+        }
+      ]
+    },
+    {
+      "group_id": 58,
+      "base_token_ids": [
+        4411
+      ],
+      "target_token_ids": [
+        13605
+      ],
+      "pairs": [
+        {
+          "word0": "Ġbelieve",
+          "word1": "Ġbelieves",
+          "token_id_0": 4411,
+          "token_id_1": 13605
+        }
+      ]
+    },
+    {
+      "group_id": 59,
+      "base_token_ids": [
+        3182
+      ],
+      "target_token_ids": [
+        58519
+      ],
+      "pairs": [
+        {
+          "word0": "create",
+          "word1": "creates",
+          "token_id_0": 3182,
+          "token_id_1": 58519
+        }
+      ]
+    },
+    {
+      "group_id": 60,
+      "base_token_ids": [
+        7712
+      ],
+      "target_token_ids": [
+        43848
+      ],
+      "pairs": [
+        {
+          "word0": "craft",
+          "word1": "Ġcrafts",
+          "token_id_0": 7712,
+          "token_id_1": 43848
+        }
+      ]
+    },
+    {
+      "group_id": 61,
+      "base_token_ids": [
+        2768
+      ],
+      "target_token_ids": [
+        7706
+      ],
+      "pairs": [
+        {
+          "word0": "point",
+          "word1": "points",
+          "token_id_0": 2768,
+          "token_id_1": 7706
+        }
+      ]
+    },
+    {
+      "group_id": 62,
+      "base_token_ids": [
+        31072
+      ],
+      "target_token_ids": [
+        74662
+      ],
+      "pairs": [
+        {
+          "word0": "Ġintegrate",
+          "word1": "Ġintegrates",
+          "token_id_0": 31072,
+          "token_id_1": 74662
+        }
+      ]
+    },
+    {
+      "group_id": 63,
+      "base_token_ids": [
+        15840
+      ],
+      "target_token_ids": [
+        38571
+      ],
+      "pairs": [
+        {
+          "word0": "develop",
+          "word1": "Ġdevelops",
+          "token_id_0": 15840,
+          "token_id_1": 38571
+        }
+      ]
+    },
+    {
+      "group_id": 64,
+      "base_token_ids": [
+        35531
+      ],
+      "target_token_ids": [
+        35008
+      ],
+      "pairs": [
+        {
+          "word0": "wire",
+          "word1": "Ġwires",
+          "token_id_0": 35531,
+          "token_id_1": 35008
+        }
+      ]
+    },
+    {
+      "group_id": 65,
+      "base_token_ids": [
+        23362
+      ],
+      "target_token_ids": [
+        77709
+      ],
+      "pairs": [
+        {
+          "word0": "support",
+          "word1": "supports",
+          "token_id_0": 23362,
+          "token_id_1": 77709
+        }
+      ]
+    },
+    {
+      "group_id": 66,
+      "base_token_ids": [
+        18379
+      ],
+      "target_token_ids": [
+        56824
+      ],
+      "pairs": [
+        {
+          "word0": "Ġenhance",
+          "word1": "Ġenhances",
+          "token_id_0": 18379,
+          "token_id_1": 56824
+        }
+      ]
+    },
+    {
+      "group_id": 67,
+      "base_token_ids": [
+        14907
+      ],
+      "target_token_ids": [
+        36067
+      ],
+      "pairs": [
+        {
+          "word0": "Ġencourage",
+          "word1": "Ġencourages",
+          "token_id_0": 14907,
+          "token_id_1": 36067
+        }
+      ]
+    },
+    {
+      "group_id": 68,
+      "base_token_ids": [
+        16557
+      ],
+      "target_token_ids": [
+        56222
+      ],
+      "pairs": [
+        {
+          "word0": "mount",
+          "word1": "Ġmounts",
+          "token_id_0": 16557,
+          "token_id_1": 56222
+        }
+      ]
+    },
+    {
+      "group_id": 69,
+      "base_token_ids": [
+        20257
+      ],
+      "target_token_ids": [
+        63322
+      ],
+      "pairs": [
+        {
+          "word0": "contract",
+          "word1": "contracts",
+          "token_id_0": 20257,
+          "token_id_1": 63322
+        }
+      ]
+    },
+    {
+      "group_id": 70,
+      "base_token_ids": [
+        810
+      ],
+      "target_token_ids": [
+        4776
+      ],
+      "pairs": [
+        {
+          "word0": "use",
+          "word1": "uses",
+          "token_id_0": 810,
+          "token_id_1": 4776
+        }
+      ]
+    },
+    {
+      "group_id": 71,
+      "base_token_ids": [
+        13709
+      ],
+      "target_token_ids": [
+        38973
+      ],
+      "pairs": [
+        {
+          "word0": "bridge",
+          "word1": "Ġbridges",
+          "token_id_0": 13709,
+          "token_id_1": 38973
+        }
+      ]
+    },
+    {
+      "group_id": 72,
+      "base_token_ids": [
+        19681
+      ],
+      "target_token_ids": [
+        95831
+      ],
+      "pairs": [
+        {
+          "word0": "Ġstrengthen",
+          "word1": "Ġstrengthens",
+          "token_id_0": 19681,
+          "token_id_1": 95831
+        }
+      ]
+    },
+    {
+      "group_id": 73,
+      "base_token_ids": [
+        2685
+      ],
+      "target_token_ids": [
+        96715
+      ],
+      "pairs": [
+        {
+          "word0": "stand",
+          "word1": "stands",
+          "token_id_0": 2685,
+          "token_id_1": 96715
+        }
+      ]
+    },
+    {
+      "group_id": 74,
+      "base_token_ids": [
+        13096
+      ],
+      "target_token_ids": [
+        13598
+      ],
+      "pairs": [
+        {
+          "word0": "keep",
+          "word1": "Ġkeeps",
+          "token_id_0": 13096,
+          "token_id_1": 13598
+        }
+      ]
+    },
+    {
+      "group_id": 75,
+      "base_token_ids": [
+        7265
+      ],
+      "target_token_ids": [
+        12033
+      ],
+      "pairs": [
+        {
+          "word0": "begin",
+          "word1": "Ġbegins",
+          "token_id_0": 7265,
+          "token_id_1": 12033
+        }
+      ]
+    },
+    {
+      "group_id": 76,
+      "base_token_ids": [
+        19016
+      ],
+      "target_token_ids": [
+        4648
+      ],
+      "pairs": [
+        {
+          "word0": "have",
+          "word1": "has",
+          "token_id_0": 19016,
+          "token_id_1": 4648
+        }
+      ]
+    },
+    {
+      "group_id": 77,
+      "base_token_ids": [
+        49977
+      ],
+      "target_token_ids": [
+        94355
+      ],
+      "pairs": [
+        {
+          "word0": "Ġstimulate",
+          "word1": "Ġstimulates",
+          "token_id_0": 49977,
+          "token_id_1": 94355
+        }
+      ]
+    },
+    {
+      "group_id": 78,
+      "base_token_ids": [
+        28488
+      ],
+      "target_token_ids": [
+        26674
+      ],
+      "pairs": [
+        {
+          "word0": "perform",
+          "word1": "Ġperforms",
+          "token_id_0": 28488,
+          "token_id_1": 26674
+        }
+      ]
+    },
+    {
+      "group_id": 79,
+      "base_token_ids": [
+        6628
+      ],
+      "target_token_ids": [
+        25935
+      ],
+      "pairs": [
+        {
+          "word0": "save",
+          "word1": "Ġsaves",
+          "token_id_0": 6628,
+          "token_id_1": 25935
+        }
+      ]
+    },
+    {
+      "group_id": 80,
+      "base_token_ids": [
+        7596
+      ],
+      "target_token_ids": [
+        56227
+      ],
+      "pairs": [
+        {
+          "word0": "construct",
+          "word1": "Ġconstructs",
+          "token_id_0": 7596,
+          "token_id_1": 56227
+        }
+      ]
+    },
+    {
+      "group_id": 81,
+      "base_token_ids": [
+        84739
+      ],
+      "target_token_ids": [
+        68489
+      ],
+      "pairs": [
+        {
+          "word0": "engage",
+          "word1": "Ġengages",
+          "token_id_0": 84739,
+          "token_id_1": 68489
+        }
+      ]
+    },
+    {
+      "group_id": 82,
+      "base_token_ids": [
+        1371
+      ],
+      "target_token_ids": [
+        285
+      ],
+      "pairs": [
+        {
+          "word0": "be",
+          "word1": "is",
+          "token_id_0": 1371,
+          "token_id_1": 285
+        }
+      ]
+    },
+    {
+      "group_id": 83,
+      "base_token_ids": [
+        50966
+      ],
+      "target_token_ids": [
+        28844
+      ],
+      "pairs": [
+        {
+          "word0": "assist",
+          "word1": "Ġassists",
+          "token_id_0": 50966,
+          "token_id_1": 28844
+        }
+      ]
+    },
+    {
+      "group_id": 84,
+      "base_token_ids": [
+        10279
+      ],
+      "target_token_ids": [
+        27627
+      ],
+      "pairs": [
+        {
+          "word0": "Ġdecide",
+          "word1": "Ġdecides",
+          "token_id_0": 10279,
+          "token_id_1": 27627
+        }
+      ]
+    },
+    {
+      "group_id": 85,
+      "base_token_ids": [
+        7976
+      ],
+      "target_token_ids": [
+        61990
+      ],
+      "pairs": [
+        {
+          "word0": "rent",
+          "word1": "Ġrents",
+          "token_id_0": 7976,
+          "token_id_1": 61990
+        }
+      ]
+    },
+    {
+      "group_id": 86,
+      "base_token_ids": [
+        4228
+      ],
+      "target_token_ids": [
+        31739
+      ],
+      "pairs": [
+        {
+          "word0": "Ġtreat",
+          "word1": "Ġtreats",
+          "token_id_0": 4228,
+          "token_id_1": 31739
+        }
+      ]
+    },
+    {
+      "group_id": 87,
+      "base_token_ids": [
+        14906
+      ],
+      "target_token_ids": [
+        72953
+      ],
+      "pairs": [
+        {
+          "word0": "program",
+          "word1": "programs",
+          "token_id_0": 14906,
+          "token_id_1": 72953
+        }
+      ]
+    },
+    {
+      "group_id": 88,
+      "base_token_ids": [
+        3346
+      ],
+      "target_token_ids": [
+        5780
+      ],
+      "pairs": [
+        {
+          "word0": "go",
+          "word1": "Ġgoes",
+          "token_id_0": 3346,
+          "token_id_1": 5780
+        }
+      ]
+    },
+    {
+      "group_id": 89,
+      "base_token_ids": [
+        12998
+      ],
+      "target_token_ids": [
+        65109
+      ],
+      "pairs": [
+        {
+          "word0": "escape",
+          "word1": "Ġescapes",
+          "token_id_0": 12998,
+          "token_id_1": 65109
+        }
+      ]
+    },
+    {
+      "group_id": 90,
+      "base_token_ids": [
+        5834
+      ],
+      "target_token_ids": [
+        22111
+      ],
+      "pairs": [
+        {
+          "word0": "build",
+          "word1": "Ġbuilds",
+          "token_id_0": 5834,
+          "token_id_1": 22111
+        }
+      ]
+    },
+    {
+      "group_id": 91,
+      "base_token_ids": [
+        3678
+      ],
+      "target_token_ids": [
+        27749
+      ],
+      "pairs": [
+        {
+          "word0": "click",
+          "word1": "Ġclicks",
+          "token_id_0": 3678,
+          "token_id_1": 27749
+        }
+      ]
+    },
+    {
+      "group_id": 92,
+      "base_token_ids": [
+        26732
+      ],
+      "target_token_ids": [
+        82387
+      ],
+      "pairs": [
+        {
+          "word0": "Ġembrace",
+          "word1": "Ġembraces",
+          "token_id_0": 26732,
+          "token_id_1": 82387
+        }
+      ]
+    },
+    {
+      "group_id": 93,
+      "base_token_ids": [
+        15759
+      ],
+      "target_token_ids": [
+        90187
+      ],
+      "pairs": [
+        {
+          "word0": "Ġparticipate",
+          "word1": "Ġparticipates",
+          "token_id_0": 15759,
+          "token_id_1": 90187
+        }
+      ]
+    },
+    {
+      "group_id": 94,
+      "base_token_ids": [
+        16792
+      ],
+      "target_token_ids": [
+        42972
+      ],
+      "pairs": [
+        {
+          "word0": "Ġcontribute",
+          "word1": "Ġcontributes",
+          "token_id_0": 16792,
+          "token_id_1": 42972
+        }
+      ]
+    },
+    {
+      "group_id": 95,
+      "base_token_ids": [
+        95761
+      ],
+      "target_token_ids": [
+        13230
+      ],
+      "pairs": [
+        {
+          "word0": "suggest",
+          "word1": "Ġsuggests",
+          "token_id_0": 95761,
+          "token_id_1": 13230
+        }
+      ]
+    },
+    {
+      "group_id": 96,
+      "base_token_ids": [
+        10397
+      ],
+      "target_token_ids": [
+        27688
+      ],
+      "pairs": [
+        {
+          "word0": "train",
+          "word1": "Ġtrains",
+          "token_id_0": 10397,
+          "token_id_1": 27688
+        }
+      ]
+    },
+    {
+      "group_id": 97,
+      "base_token_ids": [
+        21510
+      ],
+      "target_token_ids": [
+        10901
+      ],
+      "pairs": [
+        {
+          "word0": "leave",
+          "word1": "Ġleaves",
+          "token_id_0": 21510,
+          "token_id_1": 10901
+        }
+      ]
+    },
+    {
+      "group_id": 98,
+      "base_token_ids": [
+        13083
+      ],
+      "target_token_ids": [
+        51594
+      ],
+      "pairs": [
+        {
+          "word0": "Ġrealize",
+          "word1": "Ġrealizes",
+          "token_id_0": 13083,
+          "token_id_1": 51594
+        }
+      ]
+    },
+    {
+      "group_id": 99,
+      "base_token_ids": [
+        56576
+      ],
+      "target_token_ids": [
+        11074
+      ],
+      "pairs": [
+        {
+          "word0": "feel",
+          "word1": "Ġfeels",
+          "token_id_0": 56576,
+          "token_id_1": 11074
+        }
+      ]
+    }
+  ],
+  "algorithm": {
+    "model_repo": "Qwen/Qwen3-8B",
+    "concept": "verb_third",
+    "layer_idx": 18,
+    "model_dtype": "float16",
+    "ad_model_dtype": "float16",
+    "actual_H_and_solve_dtype": "float32",
+    "explicit_J_storage_dtype": "float32",
+    "reference_dtype": "float64",
+    "attention": "eager",
+    "tf32": false,
+    "dropout": false,
+    "use_cache": false,
+    "parameters_require_grad": false,
+    "top_k": 1000,
+    "rank": 50,
+    "oversampling": 20,
+    "n_hz_pullbacks": 20,
+    "seed": 42,
+    "power_iterations": 0,
+    "fisher_alpha_c": 1.0,
+    "c_min": 0.5,
+    "actual_inverse": "original_FP32_subtraction_form",
+    "alpha_policy": "actual_retained_pos_gt_1e-10_lmax_pos[len(pos)//2]_floor_1e-12_shared",
+    "vjp_chunk_size": 1,
+    "vocab_block_size": 4096
+  },
+  "calibration": {
+    "policy": "legacy_then_bounded_fallback",
+    "schedule": "lazy_fisher_then_euclidean_step_only",
+    "target_pw": 0.9,
+    "n_steps": 30,
+    "lo": 0.1,
+    "hi": 50.0,
+    "n_binary": 15,
+    "bounded_candidates": [
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0
+    ]
+  },
+  "prefix": {
+    "max_updates": 11,
+    "original_limit": 30,
+    "stop_prob": 0.95,
+    "checkpoint_rule": "t=min(10,L-1) if L>=2 else no_nonbase_preupdate"
+  }
+}
